@@ -1,0 +1,73 @@
+import type { HeroDefinition } from "../types";
+
+export const HEROES: HeroDefinition[] = [
+  {
+    id: "knight",
+    name: "Knight",
+    emoji: "🛡️",
+    tagline: "Steady blocks and brave charges",
+    locked: false,
+    proOnly: false,
+    price: 0,
+    accent: "from-amber-400 to-orange-500",
+    pieceGradient: "from-rose-400 to-red-700",
+    glowColor: "251,191,36",
+    captureParticle: "bg-amber-300",
+  },
+  {
+    id: "wizard",
+    name: "Wizard",
+    emoji: "🧙",
+    tagline: "Tricky moves with spark and flair",
+    locked: false,
+    proOnly: false,
+    price: 80,
+    accent: "from-violet-400 to-fuchsia-500",
+    pieceGradient: "from-violet-400 to-fuchsia-700",
+    glowColor: "192,132,252",
+    captureParticle: "bg-fuchsia-300",
+  },
+  {
+    id: "warrior",
+    name: "Warrior",
+    emoji: "⚔️",
+    tagline: "Bold strikes and fearless pace",
+    locked: false,
+    proOnly: false,
+    price: 100,
+    accent: "from-sky-400 to-cyan-500",
+    pieceGradient: "from-sky-400 to-cyan-700",
+    glowColor: "56,189,248",
+    captureParticle: "bg-cyan-300",
+  },
+  {
+    id: "dragon-master",
+    name: "Dragon Master",
+    emoji: "🐉",
+    tagline: "Rule the board with fiery style",
+    locked: true,
+    proOnly: true,
+    price: 0,
+    accent: "from-rose-500 to-red-600",
+    pieceGradient: "from-orange-500 to-red-700",
+    glowColor: "251,113,133",
+    captureParticle: "bg-orange-400",
+  },
+  {
+    id: "shadow-ninja",
+    name: "Shadow Ninja",
+    emoji: "🥷",
+    tagline: "Silent jumps and clever traps",
+    locked: true,
+    proOnly: true,
+    price: 0,
+    accent: "from-slate-600 to-indigo-900",
+    pieceGradient: "from-slate-500 to-indigo-800",
+    glowColor: "129,140,248",
+    captureParticle: "bg-indigo-300",
+  },
+];
+
+export function getHeroById(id: string): HeroDefinition | undefined {
+  return HEROES.find((h) => h.id === id);
+}
