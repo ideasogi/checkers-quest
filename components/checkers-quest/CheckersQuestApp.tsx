@@ -277,6 +277,7 @@ export function CheckersQuestApp() {
                 onMatchComplete={handleMatchComplete}
                 onLevelUp={handleLevelUp}
                 onRegister={() => setShowRegister(true)}
+                
               />
             </motion.div>
           ) : null}
