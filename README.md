@@ -22,7 +22,8 @@
 
 | Система выбора героев и Магазин |
 |---|
-| <img src="Screenshot 2026-05-17 at 23.39.30.jpg" width="450" alt="Checkers Quest Hero Selection"/> |
+| <img width="863" height="1024" alt="image" src="https://github.com/user-attachments/assets/f6bbde34-5c76-4af7-a85a-af2c150a7871" />
+
 | *Элементы экрана выбора персонажей, механика магазина за игровое золото и интеграция премиум-тарифа (PRO) для валидации монетизации.* |
 
 ---
