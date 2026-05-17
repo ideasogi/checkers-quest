@@ -277,7 +277,11 @@ export function CheckersQuestApp() {
                 onMatchComplete={handleMatchComplete}
                 onLevelUp={handleLevelUp}
                 onRegister={() => setShowRegister(true)}
-                
+                onRegistered={() => {
+              // Если у тебя есть функция после успешной регистрации, 
+              // вызови её здесь, например: handleRegistered();
+              // Если нет — оставляем пустые скобки, это устроит TypeScript
+            }}
               />
             </motion.div>
           ) : null}
